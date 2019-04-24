@@ -1,12 +1,9 @@
 Snipt offers a full featured blogging platform alongside its obvious code storage and
 sharing functionalities. This Snipt documents those blogging features.
 
-If you have any questions, there are a bunch of ways to get in touch:
+If you have any questions, get in touch:
 
-* Ask "nicksergeant" in #snipt on irc.freenode.net.
-* Use the comments attached to this snipt.
-* Use the support chat in the bottom right.
-* Reply to us on [Twitter](http://twitter.com/snipt).
+* Reply to us on [Twitter](http://twitter.com/sniptdotnet).
 * File a support ticket on [GitHub](https://github.com/nicksergeant/snipt/issues)
 
 ## URLs
