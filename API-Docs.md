@@ -2,7 +2,6 @@ The Snipt API provides all of the functionality needed to interact with public a
 snipts. The entire Snipt UI is actually powered by the API behind the scenes. If you have
 an issue with the API, you have a few options:
 
-* Use the comments attached to this snipt.
 * Reply to us on [Twitter](http://twitter.com/snipt).
 * File a support ticket on [GitHub](https://github.com/nicksergeant/snipt/issues)
 
